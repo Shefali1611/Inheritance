@@ -1,0 +1,8 @@
+F:\Learning\Oopscncepts\Inheritance\bin\Debug\Inheritance.exe.config
+F:\Learning\Oopscncepts\Inheritance\bin\Debug\Inheritance.exe
+F:\Learning\Oopscncepts\Inheritance\bin\Debug\Inheritance.pdb
+F:\Learning\Oopscncepts\Inheritance\obj\Debug\Inheritance.csproj.AssemblyReference.cache
+F:\Learning\Oopscncepts\Inheritance\obj\Debug\Inheritance.csproj.CoreCompileInputs.cache
+F:\Learning\Oopscncepts\Inheritance\obj\Debug\Inheritance.exe
+F:\Learning\Oopscncepts\Inheritance\obj\Debug\Inheritance.pdb
+F:\Learning\Oopscncepts\Inheritance\obj\Debug\Inheritance.exe.config
